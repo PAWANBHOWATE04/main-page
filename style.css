@@ -9,6 +9,11 @@
     height: 100vh;
     background-color: #F1F2ED;
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
 }
 
 .navbar {
@@ -18,7 +23,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: absolute;
     /* border: 1px solid black; */
 
 }
@@ -34,12 +38,15 @@
     height: 60px;
 
 }
+
 .info ul {
+    transition: all 5s ease-in-out;
     list-style: none;
     display: flex;
     gap: 40px;
-    
+
 }
+
 .info ul li {
     font-family: Work Sans, sans-serif;
     font-size: 20px;
@@ -48,6 +55,7 @@
     color: #213D34;
 
 }
+
 .login-link {
     font-family: Work Sans, sans-serif;
     font-size: 20px;
@@ -56,11 +64,13 @@
     color: #213D34;
     text-decoration: none;
 }
-.login{
+
+.login {
     display: flex;
     align-items: center;
     gap: 20px;
 }
+
 .btn-start {
     width: 200px;
     height: 64px;
@@ -75,3 +85,161 @@
     cursor: pointer;
 }
 
+
+
+.hero {
+    width: 90vw;
+    height: 62vh;
+    margin: 20px;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: 0.1px solid black; */
+}
+
+.heroText {
+    width: 90vw;
+    height: 12vh;
+    /* border: 0.1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 30px;
+    font-family: work sans, sans-serif;
+    line-height: 28px;
+    letter-spacing: 2px;
+
+}
+
+.heroImage {
+    width: 90vw;
+    height: 50vh;
+    display: flex;
+    gap: 2.5vw;
+    justify-content: center;
+    align-items: center;
+    /* border: 0.1px solid black; */
+}
+
+.heroImage>div {
+    height: 40vh;
+    width: 15vw;
+    /* border: 0.1px solid black; */
+    border-radius: 30px;
+}
+
+.sec1 {
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1vw;
+}
+.sec2{
+     margin-top: 10vh;
+}
+
+.sec2 img {
+    height: 40vh;
+    width: 15vw;
+    /* margin-top: 10vh; */
+}
+
+.sec3 {
+    /* border: 0.1px solid black; */
+    width: 20vw !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 10vh;
+}
+
+.sec3 > div {
+    /* border: 0.1px solid black; */
+    width: 20vw;
+    height: 15vh;
+}
+.btn-group {
+    margin-top: 2vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.btn-group button {
+    width: 12vw;
+    border-radius: 30px;
+    height: 6vh;
+    
+}
+.demo{
+    background-color: transparent;
+    border: 0.1px solid black;
+}
+.free{
+    background-color: #D9EF78;
+    border: none;
+}
+.usercount {
+    border-radius: 30px;
+    background-color: #213D34;
+    color: #D9EF78;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.sec4 {
+    margin-top: 10vh;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1vw;
+
+}
+
+.sec5 img {
+    height: 40vh;
+    width: 15vw;
+}
+
+.image2 img {
+    height: 25vh;
+    width: 13vw;
+    align-self: center;
+    /* border: 0.1px solid black; */
+
+}
+
+@media screen and (max-width: 900px) {
+    .info ul {
+        display: none;
+
+    }
+
+    /* .sec1,
+    .sec5,
+    .sec3 {
+        display: none;
+    }
+    .heroImage>div{
+        width: 450px;
+    }
+.sec2, .sec4{
+    margin-top: 0;
+}
+.sec2 img, .sec4 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;  
+        border-radius: 30px;
+    } */
+}
